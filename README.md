@@ -46,9 +46,11 @@ Full-stack developer at HPK Technology, working across backend services, web fro
 ### Contact
 
 <p>
-<a href="mailto:kaowkertkaow@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img alt="Email kaowkertkaow@gmail.com" src="assets/contact-email-light.svg" width="256"></picture></a>
-<a href="https://www.linkedin.com/in/krypt0nz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img alt="LinkedIn in/krypt0nz" src="assets/contact-linkedin-light.svg" width="256"></picture></a>
-<a href="https://t.me/krypt0nz9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-telegram-dark.svg"><img alt="Telegram @krypt0nz9" src="assets/contact-telegram-light.svg" width="256"></picture></a>
+<a href="mailto:kaowkertkaow@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img alt="Email kaowkertkaow@gmail.com" src="assets/contact-email-light.svg" width="776"></picture></a>
+</p>
+<p>
+<a href="https://www.linkedin.com/in/krypt0nz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img alt="LinkedIn in/krypt0nz" src="assets/contact-linkedin-light.svg" width="386"></picture></a>
+<a href="https://t.me/krypt0nz9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-telegram-dark.svg"><img alt="Telegram @krypt0nz9" src="assets/contact-telegram-light.svg" width="386"></picture></a>
 </p>
 
 <img alt="Thanks for stopping by. Krypt0nz, Full-stack Developer." src="assets/footer.svg" width="100%">
