@@ -37,6 +37,12 @@ Full-stack developer at HPK Technology, working across backend services, web fro
   <img alt="Learning roadmap. Cloud: AWS, Cloudflare. Containers: Kubernetes, Helm, Argo CD. IaC and CI/CD: Terraform, Jenkins. Servers: Linux. Monitoring: Prometheus. Security: OWASP Top 10, Burp Suite, SonarQube, Snyk, Trivy, Vault, Keycloak, Let's Encrypt." src="assets/roadmap-light.svg" width="100%">
 </picture>
 
+### Activity
+
+<img alt="Contribution skyline: the last year of GitHub contributions drawn as an isometric city, with the yearly total and active days." src="assets/skyline-card.svg" width="100%">
+
+<img alt="Weekly rhythm: one ridgeline per weekday across the weeks of the year, with weekday totals and the busiest day." src="assets/rhythm-card.svg" width="100%">
+
 ### Contact
 
 <p>
