@@ -1,4 +1,4 @@
-<img alt="Kaow, Full-stack Developer at HPK Technology. Stack: Go, PHP, Python, TypeScript, JavaScript, HTML, Vue, Nuxt, React, Next, PostgreSQL, Supabase, MongoDB, Firebase, Docker, RabbitMQ, AI." src="assets/hero.svg" width="100%">
+<img alt="Kaow, Full-stack Developer. Building products end to end. Stack: Go, PHP, Python, TypeScript, JavaScript, HTML, Vue, Nuxt, React, Next, PostgreSQL, Supabase, MongoDB, Firebase, Docker, RabbitMQ, AI." src="assets/hero.svg" width="100%">
 
 ### About
 
@@ -39,13 +39,17 @@ Full-stack developer at HPK Technology, working across backend services, web fro
 
 ### Contact
 
-<a href="mailto:kaowkertkaow@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pro-email-dark.svg"><img alt="Email kaowkertkaow@gmail.com" src="assets/pro-email-light.svg" height="44"></picture></a>
-<a href="https://th.linkedin.com/in/kertkaow-jantawong-5a2b813b8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pro-linkedin-dark.svg"><img alt="LinkedIn" src="assets/pro-linkedin-light.svg" height="44"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/pro-phone-dark.svg"><img alt="Phone +66 62 368 8864" src="assets/pro-phone-light.svg" height="44"></picture>
-<a href="https://t.me/krypt0nz9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pro-telegram-dark.svg"><img alt="Telegram @krypt0nz9" src="assets/pro-telegram-light.svg" height="44"></picture></a>
-<a href="https://www.facebook.com/krypt0nz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pro-facebook-dark.svg"><img alt="Facebook" src="assets/pro-facebook-light.svg" height="44"></picture></a>
-<a href="https://www.instagram.com/kaowkk99"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pro-instagram-dark.svg"><img alt="Instagram @kaowkk99" src="assets/pro-instagram-light.svg" height="44"></picture></a>
-
-Email kaowkertkaow@gmail.com · Phone +66 62 368 8864 · Telegram @krypt0nz9 · Instagram @kaowkk99
+<p>
+<a href="mailto:kaowkertkaow@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img alt="Email kaowkertkaow@gmail.com" src="assets/contact-email-light.svg" width="388"></picture></a>
+<a href="https://th.linkedin.com/in/kertkaow-jantawong-5a2b813b8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img alt="LinkedIn Kertkaow Jantawong" src="assets/contact-linkedin-light.svg" width="388"></picture></a>
+</p>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-phone-dark.svg"><img alt="Phone +66 62 368 8864" src="assets/contact-phone-light.svg" width="388"></picture>
+<a href="https://t.me/krypt0nz9"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-telegram-dark.svg"><img alt="Telegram @krypt0nz9" src="assets/contact-telegram-light.svg" width="388"></picture></a>
+</p>
+<p>
+<a href="https://www.facebook.com/krypt0nz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-facebook-dark.svg"><img alt="Facebook krypt0nz" src="assets/contact-facebook-light.svg" width="388"></picture></a>
+<a href="https://www.instagram.com/kaowkk99"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-instagram-dark.svg"><img alt="Instagram @kaowkk99" src="assets/contact-instagram-light.svg" width="388"></picture></a>
+</p>
 
 <img alt="Thanks for stopping by. Kaow, Full-stack Developer." src="assets/footer.svg" width="100%">
