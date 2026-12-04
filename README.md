@@ -1,4 +1,4 @@
-<img alt="Kaow, Full-stack Developer. Building products end to end. Stack: Go, PHP, Python, TypeScript, JavaScript, HTML, Vue, Nuxt, React, Next, PostgreSQL, Supabase, MongoDB, Firebase, Docker, RabbitMQ, AI." src="assets/hero.svg" width="100%">
+<img alt="Krypt0nz, Full-stack Developer. Building products end to end. Stack: Go, PHP, Python, TypeScript, JavaScript, HTML, Vue, Nuxt, React, Next, PostgreSQL, Supabase, MongoDB, Firebase, Docker, RabbitMQ, AI." src="assets/hero.svg" width="100%">
 
 ### About
 
@@ -52,4 +52,4 @@ Full-stack developer at HPK Technology, working across backend services, web fro
 <a href="https://www.instagram.com/kaowkk99"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-instagram-dark.svg"><img alt="Instagram @kaowkk99" src="assets/contact-instagram-light.svg" width="388"></picture></a>
 </p>
 
-<img alt="Thanks for stopping by. Kaow, Full-stack Developer." src="assets/footer.svg" width="100%">
+<img alt="Thanks for stopping by. Krypt0nz, Full-stack Developer." src="assets/footer.svg" width="100%">
