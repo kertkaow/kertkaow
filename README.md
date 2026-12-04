@@ -37,13 +37,6 @@ Full-stack developer at HPK Technology, working across backend services, web fro
   <img alt="Learning roadmap. Cloud: AWS, Cloudflare. Containers: Kubernetes, Helm, Argo CD. IaC and CI/CD: Terraform, GitHub Actions, GitLab CI, Jenkins. Servers: Linux, Nginx. Monitoring: Prometheus, Grafana. Security: OWASP Top 10, Burp Suite, SonarQube, Snyk, Trivy, Vault, Keycloak, OAuth and OIDC, Let's Encrypt." src="assets/roadmap-light.svg" width="100%">
 </picture>
 
-### Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kertkaow/kertkaow/output/snake-dark.svg">
-  <img alt="Contribution graph being eaten by a snake, regenerated daily" src="https://raw.githubusercontent.com/kertkaow/kertkaow/output/snake-light.svg" width="100%">
-</picture>
-
 ### Contact
 
 <a href="mailto:kaowkertkaow@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pro-email-dark.svg"><img alt="Email kaowkertkaow@gmail.com" src="assets/pro-email-light.svg" height="44"></picture></a>
