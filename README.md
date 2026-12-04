@@ -20,7 +20,7 @@ Full-stack developer at HPK Technology, working across backend services, web fro
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pro-stack-dark.svg">
-  <img alt="Languages: Go, PHP, Python, TypeScript, JavaScript, HTML. Frameworks: Vue, Nuxt, React, Next. Data: PostgreSQL, Supabase, MongoDB, Firebase. Infra: Docker, RabbitMQ." src="assets/pro-stack-light.svg" width="100%">
+  <img alt="Languages: Go, PHP, Python, TypeScript, JavaScript, HTML. Frameworks: Vue, Nuxt, React, Next. Data: PostgreSQL, Supabase, MongoDB, Firebase. Infra: Docker, RabbitMQ, Nginx, Grafana. CI/CD: GitHub Actions, GitLab CI. Auth: OAuth." src="assets/pro-stack-light.svg" width="100%">
 </picture>
 
 ### Tools
@@ -34,7 +34,7 @@ Full-stack developer at HPK Technology, working across backend services, web fro
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-dark.svg">
-  <img alt="Learning roadmap. Cloud: AWS, Cloudflare. Containers: Kubernetes, Helm, Argo CD. IaC and CI/CD: Terraform, GitHub Actions, GitLab CI, Jenkins. Servers: Linux, Nginx. Monitoring: Prometheus, Grafana. Security: OWASP Top 10, Burp Suite, SonarQube, Snyk, Trivy, Vault, Keycloak, OAuth and OIDC, Let's Encrypt." src="assets/roadmap-light.svg" width="100%">
+  <img alt="Learning roadmap. Cloud: AWS, Cloudflare. Containers: Kubernetes, Helm, Argo CD. IaC and CI/CD: Terraform, Jenkins. Servers: Linux. Monitoring: Prometheus. Security: OWASP Top 10, Burp Suite, SonarQube, Snyk, Trivy, Vault, Keycloak, Let's Encrypt." src="assets/roadmap-light.svg" width="100%">
 </picture>
 
 ### Contact
