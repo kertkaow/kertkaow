@@ -41,7 +41,7 @@ Full-stack developer at HPK Technology, working across backend services, web fro
 
 <p>
 <a href="mailto:kaowkertkaow@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img alt="Email kaowkertkaow@gmail.com" src="assets/contact-email-light.svg" width="388"></picture></a>
-<a href="https://th.linkedin.com/in/kertkaow-jantawong-5a2b813b8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img alt="LinkedIn Kertkaow Jantawong" src="assets/contact-linkedin-light.svg" width="388"></picture></a>
+<a href="https://www.linkedin.com/in/krypt0nz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img alt="LinkedIn Kertkaow Jantawong" src="assets/contact-linkedin-light.svg" width="388"></picture></a>
 </p>
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-phone-dark.svg"><img alt="Phone +66 62 368 8864" src="assets/contact-phone-light.svg" width="388"></picture>
